@@ -5,8 +5,8 @@
 | Component | Link |
 | :--- | :--- |
 | **🚀 LIVE DEMO** | [![Netlify Status](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify)](https://subhasisapi.netlify.app) |
-| **💻 FRONTEND REPO** | [![GitHub Repo](https://img.shields.io/badge/GitHub-Frontend-100000?style=for-the-badge&logo=github)](https://github.com/BlackRepper/api_project) |
-| **⚙️ BACKEND REPO** | [![GitHub Repo](https://img.shields.io/badge/GitHub-Backend-100000?style=for-the-badge&logo=github)](https://github.com/BlackRepper/api_project_backend) |
+| **💻 FRONTEND REPO** | [![GitHub Repo](https://img.shields.io/badge/GitHub-Frontend-100000?style=for-the-badge&logo=github)](https://github.com/subhasis-kalia-dev/api_project) |
+| **⚙️ BACKEND REPO** | [![GitHub Repo](https://img.shields.io/badge/GitHub-Backend-100000?style=for-the-badge&logo=github)](https://github.com/subhasis-kalia-dev/api_project_backend) |
 
 ---
 
